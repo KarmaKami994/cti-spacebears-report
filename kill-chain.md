@@ -40,8 +40,9 @@ timeline
     13. bis 25. Mai : Vermutete Aufklärung
                     : Datensammlung und Exfiltration
                     : Verzögerung von ca. 13 Tagen
-    26. Mai, 06:26 UTC : Veröffentlichung auf Data Leak Site
-                       : Öffentliche Bekanntmachung durch Space Bears
+    26. Mai : Veröffentlichung auf Data Leak Site um 06:26 UTC
+            : Öffentliche Bekanntmachung durch Space Bears
+
 ```
 
 ## Hinweis zur Visualisierung
