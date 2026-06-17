@@ -1,0 +1,58 @@
+{
+  "report_metadata": {
+    "title": "Space Bears / Phobos Ransomware - Indicators of Compromise",
+    "related_incident": "Filabe (Switzerland) - May 2026",
+    "source_attribution": "CISA Advisory AA24-060A, Open Source Intelligence",
+    "last_updated": "2026-06-17",
+    "disclaimer": "IoCs stammen aus offenen Quellen und CISA Advisories zu Phobos Ransomware. Diese Indikatoren sind allgemein mit der Phobos RaaS Plattform assoziiert, nicht zwingend spezifisch und exklusiv fuer den Filabe Vorfall verifiziert."
+  },
+  "file_hashes": {
+    "algorithm": "SHA256",
+    "values": [
+      "518544e56e8ccee401ffa1b0a01a10ce23e49ec21ec441c6c7c3951b01c1b19c",
+      "9215550ce3b164972413a329ab697012e909d543e8ac05d9901095016dd3fc6c",
+      "482754d66d01aa3579f007c2b3c3d0591865eb60ba60b9c28c66fe6f4ac53c52",
+      "c0539fd02ca0184925a932a9e926c681dc9c81b5de4624250f2dd885ca5c4763"
+    ]
+  },
+  "file_extensions": {
+    "description": "Dateierweiterungen die an verschluesselte Dateien angehaengt werden",
+    "values": [".phobos", ".phoenix", ".actin", ".help", ".mamba"]
+  },
+  "associated_tools": {
+    "description": "Frei verfuegbare Open-Source-Tools, die von Phobos-verbundenen Akteuren genutzt werden",
+    "values": [
+      {
+        "name": "Cobalt Strike",
+        "purpose": "Post-Exploitation Framework, Command and Control"
+      },
+      {
+        "name": "Bloodhound",
+        "purpose": "Active Directory Aufklaerung und Privilege Escalation Pfadfindung"
+      },
+      {
+        "name": "SmokeLoader",
+        "purpose": "Malware Loader / Erstzugriff Payload Delivery"
+      }
+    ]
+  },
+  "behavioral_indicators": {
+    "description": "Verhaltensbasierte Indikatoren, die waehrend der Ausfuehrung beobachtet wurden",
+    "values": [
+      "Loeschung von Volume Shadow Copies via vssadmin oder WMIC",
+      "Deaktivierung der Windows Firewall",
+      "Aenderung der Boot Status Policy fuer Start trotz Boot-Fehlern",
+      "Deaktivierung der Windows Recovery Environment (WinRE)",
+      "Loeschung des lokalen Backup-Katalogs",
+      "Anzeige der Loesegeldforderung via mshta.exe"
+    ]
+  },
+  "mitre_attack_techniques": {
+    "description": "Siehe README.md fuer vollstaendiges Mapping mit Tactic-Zuordnung",
+    "values": [
+      "T1593", "T1566", "T1190", "T1078", "T1053", "T1548",
+      "T1027", "T1083", "T1135", "T1087", "T1057", "T1005",
+      "T1486", "T1490"
+    ]
+  }
+}
